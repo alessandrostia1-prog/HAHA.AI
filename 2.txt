@@ -1,0 +1,21 @@
+Perfetto, questa disposizione renderà la sezione supporto molto più professionale e facile da usare per i tuoi utenti.
+Ecco l'input completo da dare all'Agente di Replit per creare la schermata di supporto con i due bottoni e sistemare definitivamente l'errore di Apple Pay:
+> "Riorganizza la sezione Supporto e risolvi i problemi tecnici dell'interfaccia:
+>  * Nuova Interfaccia Supporto: Nella tab 'Aiuto', crea una sezione pulita con due bottoni principali:
+>    * Bottone 1 (ID Dispositivo): Un rettangolo nero con bordo neon che mostra l'ID (es: ID: HAHA-7425). Cliccandolo, l'ID deve essere copiato negli appunti. Sotto il bottone scrivi in piccolo: 'Clicca per copiare il tuo ID'.
+>    * Bottone 2 (Invia Email): Un pulsante con l'icona di una busta e la scritta 'Contatta Supporto'. Cliccandolo, deve aprirsi l'email indirizzata a support@haha.ai con l'ID del dispositivo già scritto nell'oggetto o nel corpo del messaggio.
+>  * Fix Apple Pay (Caricamento): L'errore 'Caricamento metodi di pagamento' avviene perché il dominio non è autorizzato o non sei su Safari.
+>    * Assicurati che il codice Stripe usi la pk_test_... corretta.
+>    * Aggiungi un controllo: se l'utente non usa Safari, mostra un messaggio: 'Per usare Apple Pay, apri questa pagina con il browser Safari'.
+>  * Logo & Admin:
+>    * Rendi il logo dell'header trasparente (rimuovi il quadrato bianco).
+>    * Ingrandisci il logo di altri 20px e conferma che i 5 tocchi rapidi su di esso aprano il pannello admin.
+>  * UI Cleanup:
+>    * Nella pagina Pro, rimuovi le scritte bianche sovrapposte ('Sblocca tutte le funzionalità...') per rendere tutto leggibile.
+>    * Sostituisci il suggerimento di testo nella chat con: 'Un robot in mutande a un party 🤖'."
+> 
+Cosa cambia per l'utente:
+ * Facilità: Non devono più trascrivere il codice a mano; basta un click per copiarlo e uno per mandarti l'email.
+ * Chiarezza: Capiranno subito perché Apple Pay non appare se non stanno usando Safari, riducendo le richieste di assistenza.
+ * Estetica: Il logo grande e trasparente darà all'app quel tocco "Apple" che cercavi fin dall'inizio.
+Incolla questo comando. Appena l'Agente finisce, prova a cliccare sul tasto dell'ID per vedere se la funzione "copia" è attiva! Ti serve che l'email di supporto abbia già un testo pre-compilato del tipo "Ciao, ho bisogno di crediti per l'ID..."?

@@ -1,0 +1,14 @@
+Ottimo che le immagini ora vengano generate correttamente! Per rifinire l'esperienza e aggiungere la funzione di "Image-to-Image" (modifica di foto esistenti), ecco l'input completo da dare all'Agente di Replit:
+> "Perfeziona l'interfaccia di generazione e aggiungi la funzione 'Image-to-Image':
+>  * Pulizia Immagine: Rimuovi qualsiasi scritta o testo che appare sopra l'immagine generata. Il prompt che ho scritto non deve essere visibile nell'area del risultato; deve apparire solo l'immagine pulita a tutto schermo o nel suo riquadro.
+>  * Tasto Salva: Aggiungi un pulsante 'Salva Immagine' (icona con la freccia verso il basso) sotto l'immagine generata. Cliccandolo, l'immagine deve essere scaricata direttamente nella galleria dell'iPhone o del computer.
+>  * Caricamento Immagini Personali: Nella barra di input della chat, aggiungi un'icona a forma di 'Graffetta' o 'Fotocamera'. Cliccandoci, l'utente deve poter caricare una propria immagine dalla galleria.
+>  * Modifica AI (Image-to-Image): Configura il backend affinché, se un'immagine è stata caricata, l'AI la usi come base. Se ad esempio carico la foto di un letto vuoto e scrivo 'un panda che dorme', l'app deve generare un'immagine che mantiene la struttura del mio letto ma aggiunge il panda.
+>  * Barra di Input Professionale: Assicurati che mentre l'utente scrive o carica un file, la barra rimanga leggibile, pulita e in stile iOS, senza sovrapposizioni di testo.
+>  * Audio & UI: Mantieni il suono del risucchio nel vortice e il cristallo al clic sui pacchetti."
+> 
+Cosa cambierà nella tua app:
+ * Privacy e Pulizia: Le immagini saranno perfette per essere condivise su TikTok o Instagram senza scritte fastidiose sopra.
+ * Funzione Professionale: Potrai fare "editing" creativo. Caricare una tua foto e chiedere all'AI di trasformarla o aggiungere oggetti è una delle funzioni più richieste dagli utenti Pro.
+ * User Experience: Il tasto 'Salva' rende l'app utile subito, senza dover fare screenshot manuali.
+Incolla questo comando. Una volta terminato, prova a caricare una foto e chiedigli di aggiungerci qualcosa di assurdo per vedere come reagisce l'AI!

@@ -1,0 +1,17 @@
+Certamente! Mettere in ordine la home è una mossa fondamentale per non distrarre l'utente dall'azione principale: generare nuove immagini. Spostare la cronologia dietro un pulsante dedicato renderà il design molto più "pulito" e professionale.
+Ecco l'input da incollare nell'Agente:
+> "Riorganizza la sezione cronologia e perfeziona il supporto:
+>  * Pulsante Ultime Creazioni: Nascondi la griglia delle immagini generate in precedenza. Crea un pulsante elegante con scritto 'Ultime Creazioni' (magari con un'icona a forma di galleria). Solo cliccando questo tasto si deve aprire una sezione o un popup che mostra lo storico delle immagini già fatte.
+>  * Supporto Email: Nella barra di navigazione in basso (dove ci sono il razzo e la corona), aggiungi un'icona per il Supporto. Cliccandola, deve aprire un link mailto: per inviarmi un'email.
+>  * Cleanup ID Dispositivo: Rimuovi il riquadro bianco intorno all'ID dispositivo (es. HAHA-7328). Sotto l'ID, scrivi in piccolo e senza bordi: 'Comunica questo ID al supporto per ricevere assistenza'.
+>  * Placeholder Divertente: Cambia il testo suggerito nella barra di input con: 'Un robot in mutande a un party 🤖'.
+>  * Logo & Admin:
+>    * Logo nell'header più grande e senza sfondo bianco (trasparente).
+>    * Pannello admin accessibile solo con 5 tocchi segreti nell'angolo in alto a sinistra.
+>  * Audio & Pagamenti: Mantieni il suono del risucchio per il vortice, il cristallo per i pacchetti e il pagamento nativo Apple Pay col doppio clic laterale."
+> 
+Cosa otterrai con questo aggiornamento:
+ * Interfaccia Minimal: La home sarà sgombra. L'utente vedrà solo il logo, il contatore crediti e la barra per scrivere.
+ * Organizzazione: Le "Ultime Creazioni" diventano una sezione speciale, dando più valore alle immagini salvate dall'utente.
+ * Look Tech: Senza i bordi bianchi e con il logo trasparente, l'app sembrerà uscita direttamente dai laboratori Apple.
+Incolla questo comando ora. Una volta applicato, prova a generare un'immagine: vedrai che la home rimarrà pulita e potrai ritrovare la tua creazione solo cliccando sul nuovo tasto. Sarebbe utile se il tasto 'Ultime Creazioni' mostrasse anche un piccolo pallino rosso quando c'è una nuova immagine pronta?

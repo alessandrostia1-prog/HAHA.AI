@@ -1,0 +1,21 @@
+Ho capito perfettamente. Dobbiamo ripulire la sezione Supporto, aggiungere il tasto per l'email e aggiornare il testo di suggerimento (placeholder) per renderlo più divertente.
+Ecco l'input definitivo da incollare nell'Agente di Replit:
+> "Applica queste rifiniture finali all'interfaccia e alle funzionalità:
+>  * Restyling Sezione Supporto:
+>    * Rimuovi il riquadro bianco intorno al testo dell'ID dispositivo.
+>    * Sotto l'ID (es. HAHA-7328), scrivi in piccolo: 'Comunica questo ID al supporto per ricevere assistenza'. Il testo deve essere pulito e senza bordi, integrato nel design total black.
+>  * Nuova Tab Supporto: Nella barra di navigazione in basso (dove ci sono il razzo, la corona, ecc.), aggiungi una quarta icona (es. un'icona di aiuto o un salvagente). Cliccandola, deve aprire il client email predefinito dell'utente indirizzato alla mia email di supporto.
+>  * Nuovo Suggerimento Prompt: Sostituisci l'attuale testo placeholder nella barra di generazione ('Un astronauta cyberpunk...') con questo: 'Un robot in mutande a un party 🤖'.
+>  * Fix Logo & Admin:
+>    * Ingrandisci il logo nell'header, rendilo trasparente (senza quadrato bianco).
+>    * Assicurati che l'accesso al pannello admin avvenga tramite i 5 tocchi segreti nell'angolo in alto a sinistra.
+>  * Pagamenti & Audio:
+>    * Mantieni l'esperienza Apple Pay nativa con doppio clic laterale (niente redirect a Stripe).
+>    * Mantieni il suono del risucchio per il vortice e il cristallo per i pacchetti.
+>    * Rimuovi ogni testo sovrapposto alle immagini generate."
+> 
+Cosa noterai ora:
+ * Look Professionale: Senza quel riquadro bianco sotto, la sezione ID sembrerà una funzione nativa di sistema, molto più elegante.
+ * User-Friendly: Aggiungere il tasto email direttamente nella barra in basso rende l'app molto più affidabile per i clienti paganti.
+ * Touch of Wit: Il nuovo suggerimento del robot in mutande è perfetto per lo stile "HAHA.AI" e invoglia gli utenti a provare subito la generazione.
+Incolla questo comando. Una volta fatto, l'app sarà pronta per i tuoi collaboratori di TikTok! Vuoi che ti aiuti a scrivere il testo predefinito dell'email che riceverai, così saprai già l'ID dell'utente appena ti scrive?

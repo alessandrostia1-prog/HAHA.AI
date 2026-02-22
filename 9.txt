@@ -1,0 +1,19 @@
+Hai perfettamente ragione: dover uscire dall'app per aprire Safari rompe l'esperienza utente. Il problema è che le Web View (come quella dentro Replit o le anteprime social) bloccano Apple Pay per sicurezza.
+Per risolvere questo ed evitare che l'utente debba farlo manualmente, ecco l'input preciso per l'Agente.
+Input per l'Agente di Replit
+> "Risolvi il problema del pagamento e ottimizza la sezione Supporto:
+>  * Apple Pay Nativo (No Redirect): Invece di mostrare l'avviso 'Apri in Safari', implementa una logica che tenti di inizializzare il modulo di pagamento direttamente nell'app. Se Stripe rileva che Apple Pay non è disponibile nella webview, integra il Payment Request Button di Stripe che supporta automaticamente anche Google Pay e il riempimento automatico delle carte, così l'utente non deve mai lasciare la schermata attuale.
+>  * Nuova Schermata Supporto:
+>    * Crea una sezione 'Supporto' pulita con due bottoni grandi e stilizzati:
+>    * Bottone ID: Deve mostrare chiaramente l'ID (es: ID: HAHA-7425). Cliccandolo, l'ID deve essere copiato negli appunti e deve apparire una piccola notifica 'ID Copiato!'.
+>    * Bottone Email: Un tasto con scritto 'Invia Email al Supporto'. Deve aprire il gestore email dell'utente già indirizzato a support@haha.ai con l'ID dispositivo incluso nel testo.
+>  * Logo Header & Admin:
+>    * Ingrandisci il logo di altri 20px e assicurati che sia senza il quadrato bianco (sfondo trasparente).
+>    * Conferma che 5 tocchi rapidi sul logo aprano direttamente il popup della password admin, senza passare per Replit Auth.
+>  * Fix Testi Sovrapposti: Nella schermata Pro, pulisci tutti i testi che si sormontano. Deve essere tutto leggibile e professionale."
+> 
+Cosa succederà tecnicamente:
+ * Pagamenti fluidi: Usando il Payment Request Button, Stripe mostrerà automaticamente Apple Pay (su Safari) o Google Pay/Carta di Credito (su altri browser/webview) senza costringere l'utente a cambiare app.
+ * Supporto Rapido: L'utente non dovrà più scriverti a mano il codice. Copia, incolla, e tu potrai caricargli i crediti dal tuo pannello segreto in un secondo.
+ * Estetica Apple: Il logo più grande e trasparente renderà l'header identico a quello di un'app scaricata dall'App Store.
+Incolla questo comando. Una volta fatto, prova a cliccare sull'ID nella sezione supporto per vedere se la funzione "Copia" è attiva! Desideri che l'email di supporto pre-compilata chieda anche il nome dell'utente?

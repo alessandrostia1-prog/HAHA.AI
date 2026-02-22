@@ -1,0 +1,13 @@
+Dallo screenshot che hai mandato, il quadratino con il punto interrogativo al centro indica che l'app sta cercando di caricare un file che non esiste o che il link generato dall'intelligenza artificiale è rotto. La "scritta nera" che vedi è probabilmente il testo alternativo dell'immagine che si sovrappone perché il contenitore è vuoto.
+Ecco l'input tecnico da dare all'Agente per sbloccare la generazione e sistemare la chat:
+> "Risolvi immediatamente il bug della generazione immagini e dell'interfaccia:
+>  * Fix Generazione (Immagine Vuota): L'app mostra un'icona di errore (punto interrogativo) e non carica l'immagine. Verifica che l'URL restituito dall'API di generazione sia corretto e che venga passato correttamente al componente <img>. Assicurati che non ci siano errori di 'Mixed Content' o blocchi CORS nel backend.
+>  * Input Chat Leggibile: La barra dove scrivo è graficamente confusa e il testo si sovrappone. Riprogetta la barra di input: deve essere un campo pulito, con testo bianco su sfondo scuro, dove ciò che scrivo si legge chiaramente in tempo reale senza sparire o sovrapporsi ad altri elementi.
+>  * Rimuovi Scritte Sovrapposte: Elimina le scritte doppie che appaiono sopra e sotto il riquadro dell'immagine (es. 'Genera una banana...'). Lascia solo l'immagine pulita.
+>  * Logo & Header: Come richiesto, rendi il logo trasparente (senza il quadrato bianco) e ingrandiscilo del 30%.
+>  * Audio Feedback: Non dimenticare di mantenere il suono del risucchio nel vortice iniziale e il suono di cristallo al click sui pacchetti di pagamento."
+> 
+Cosa sta succedendo tecnicamente:
+ * Errore Immagine: L'intelligenza artificiale genera l'immagine, ma il "ponte" tra l'AI e il tuo schermo è interrotto. L'Agente deve controllare se le API (come OpenAI o Replicate) sono collegate bene.
+ * Problema Chat: Il codice attuale non gestisce bene lo spazio (padding) e il colore del testo, rendendo tutto un ammasso illeggibile mentre scrivi.
+Incolla questo comando. Una volta fatto, prova a scrivere un prompt semplice come "Gatto rosso" e vedi se finalmente appare l'immagine invece del punto interrogativo. Se continua a non andare, chiedi all'Agente: "Mostrami i log di errore del backend quando clicco su Genera".

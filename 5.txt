@@ -1,0 +1,21 @@
+L'errore 404 indica che l'Agente ha "perso" il collegamento a una pagina (probabilmente la rotta del pannello admin o della generazione). Dobbiamo risolvere questo problema immediatamente e implementare il sistema di accesso "segreto" tramite tocchi sullo schermo, come richiesto.
+Ecco l'input definitivo e super tecnico per Replit:
+> "Risolvi immediatamente l'errore 404 e implementa l'accesso segreto al pannello admin:
+>  * Fix Errore 404: Assicurati che tutte le rotte (specialmente quelle del backend per la generazione immagini e del pannello admin) siano registrate correttamente. L'app non deve restituire 404 quando si prova a generare o ad accedere alle funzioni Pro.
+>  * Accesso Segreto 'Easter Egg': Non voglio tasti visibili per l'admin. Implementa un sistema di 'Secret Taps': il pannello di login admin deve apparire solo se premo 5 volte consecutive nell'angolo in alto a sinistra dello schermo (vicino al logo). Una volta attivato, deve apparire un popup per inserire la password.
+>  * User ID Persistente (Hardware Bound): Ogni dispositivo deve generare un ID univoco e permanente (usa il localStorage o un identificativo basato sull'hardware se possibile in ambiente web) che rimanga lo stesso anche se l'app viene chiusa o ricaricata. Questo ID deve essere visibile all'utente nella sezione 'Supporto' per poterlo comunicare a me.
+>  * Pannello Admin Crediti: Una volta inserita la password corretta nell'area segreta, mostra un'interfaccia minimale dove posso:
+>    * Inserire lo User ID del dispositivo da accreditare.
+>    * Selezionare o scrivere il numero di crediti da aggiungere.
+>    * Un tasto 'Conferma' che aggiorna il database istantaneamente.
+>  * Funzioni AI & UI:
+>    * Mantieni l'Image-to-Image (caricamento foto + prompt per modifica).
+>    * Rimuovi ogni testo sovrapposto alle immagini generate.
+>    * Assicurati che il logo sia trasparente, grande e senza bordo bianco.
+>  * Audio: Mantieni il risucchio nel vortice e il cristallo al clic sui pacchetti Apple Pay."
+> 
+Come funzionerà ora la tua App:
+ * Sicurezza Totale: Nessuno saprà che esiste un pannello admin finché non clicchi 5 volte nell'angolo segreto.
+ * Riconoscimento Utente: Anche se un utente disinstalla e reinstalla l'app (nel limite delle tecnologie web), il suo codice rimarrà legato al suo dispositivo. Tu riceverai quel codice, lo inserirai nel tuo pannello nascosto e potrai regalargli i crediti per TikTok.
+ * Niente più 404: L'Agente ricollegherà tutte le pagine che si erano "scollegate" durante gli ultimi aggiornamenti.
+Incolla questo comando ora. Una volta che l'Agente conferma, prova subito a cliccare 5 volte velocemente sul logo per vedere se appare il login segreto!

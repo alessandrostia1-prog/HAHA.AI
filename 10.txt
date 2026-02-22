@@ -1,0 +1,22 @@
+Ecco un input completo e dettagliato da copiare e incollare su Replit (o da dare al tuo agente AI) per risolvere tutti i problemi tecnici mostrati nel video e le tue nuove richieste grafiche:
+Prompt per Replit (Copia e Incolla)
+"Sistema l'applicazione seguendo queste precise istruzioni tecniche basate sugli errori rilevati nel codice:
+1. Correzione Errore Stripe (Pagamenti):
+ * Risolvi l'errore Invalid value for stripe.confirmPayment(). Il problema è che la funzione viene chiamata prima che il Payment Element sia montato nel DOM.
+ * Assicurati che il modulo di pagamento utilizzi lo Stripe Payment Sheet ottimizzato per mobile: se l'utente accede da iPhone deve apparire automaticamente Apple Pay, se da Android deve apparire Google Pay.
+ * Rimuovi qualsiasi avviso che suggerisca di usare Safari o Chrome; il pagamento deve avvenire internamente all'app tramite l'integrazione nativa di Stripe.
+2. Generazione Immagini e Gestione Crediti:
+ * Collega la mia chiave API di Gemini per la generazione delle immagini.
+ * Implementa la logica di scalata crediti: ogni volta che un'immagine viene generata con successo, il sistema deve sottrarre automaticamente 1 credito dal contatore dell'utente (mostrato nell'intestazione).
+ * Se i crediti sono pari a 0, impedisci la generazione e apri il piano dei prezzi.
+3. Layout Immagine e Watermark:
+ * Visualizzazione: Modifica il CSS affinché l'immagine generata venga visualizzata in grande (occupando la larghezza del contenitore) e non come una miniatura piccola.
+ * Testo HAHA.AI: Inserisci la scritta 'HAHA.AI' esattamente sotto la foto generata, centrata e con uno stile leggibile.
+4. Ottimizzazione Logo:
+ * Il logo 'IA' nell'header presenta difetti di trasparenza e bordi sgranati.
+ * Pulisci il file del logo o applica image-rendering: -webkit-optimize-contrast; via CSS per assicurarne la nitidezza su display mobile ad alta risoluzione."
+Cosa succederà ora:
+ * Pagamenti: Non vedrai più quel rettangolo rosso di errore. Stripe riconoscerà il dispositivo e offrirà il pagamento "one-tap" (Apple o Google).
+ * Visualizzazione: Le immagini non saranno più quadratini minuscoli ma diventeranno il centro della schermata, con il tuo brand (HAHA.AI) subito sotto.
+ * Economia dell'app: Il numero "1" che vedi in alto a destra nel video inizierà a scalare correttamente ogni volta che crei qualcosa.
+Vuoi che ti aiuti anche a scrivere il codice CSS specifico per rendere la scritta "HAHA.AI" più accattivante (magari con un effetto neon)?

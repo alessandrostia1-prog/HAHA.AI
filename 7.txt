@@ -1,0 +1,16 @@
+Ho capito perfettamente il problema: l'app ha un "blocco" nel motore di generazione e l'interfaccia di input è graficamente rotta. Quella scritta nera che vedi è probabilmente un errore di sistema che non riesce a mostrarsi correttamente sullo sfondo scuro.
+Ecco l'input correttivo da incollare nell'Agente di Replit per sistemare sia la generazione che la chat:
+> "Risolvi i problemi di generazione e dell'interfaccia di input:
+>  * Fix Errore Nero: C'è un testo nero illeggibile che appare al posto dell'immagine generata. Indaga il log dell'errore (backend) e assicurati che la connessione alle API di generazione immagini sia attiva. Se c'è un errore, mostralo con un testo azzurro neon leggibile.
+>  * Chat Input Leggibile: Il campo di testo dove scrivo il prompt (attualmente 'Un astronauta cybe...') è sovrapposto o poco leggibile. Trasformalo in una input bar pulita in stile iOS: il testo deve scorrere correttamente in tempo reale mentre scrivo, senza sovrapposizioni.
+>  * Padding & Font: Aumenta lo spazio interno (padding) della barra di ricerca e usa il font 'San Francisco' bianco su sfondo grigio scuro semitrasparente (glassmorphism).
+>  * Flow Generazione: Assicurati che al clic su 'GENERA':
+>    * Venga scalato 1 credito dal contatore.
+>    * Appaia un caricatore (spinner) elegante invece della scritta nera.
+>    * L'immagine appaia chiaramente al centro dello schermo.
+>  * Logo & Header: Ricordati di rendere il logo trasparente (senza quadrato bianco) e più grande, come chiesto prima."
+> 
+Cosa succederà dopo questo comando:
+ * Generazione Attiva: L'Agente ricollegherà i "cavi" tra il tasto Genera e l'intelligenza artificiale, eliminando quel bug nero.
+ * Scrittura Fluida: Potrai leggere chiaramente cosa stai scrivendo nel prompt, proprio come quando scrivi un messaggio su WhatsApp o iMessage.
+Incolla questo comando. Se dopo averlo fatto l'immagine ancora non appare, mandami pure il video così capisco se è un problema di caricamento o di posizionamento dell'immagine stessa. Vuoi che aggiungiamo anche un tasto 'Annulla' mentre l'immagine sta caricando?

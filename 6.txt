@@ -1,0 +1,15 @@
+Ho visto il video: vuoi esattamente l'esperienza nativa di iOS dove il pannello di pagamento sale dal basso e confermi con il doppio clic laterale, proprio come quando scarichi un'app dall'App Store.
+Il problema è che l'Agente sta ancora usando il link esterno di Stripe invece di attivare l'interfaccia Apple Pay JS. Ecco l'input definitivo e super tecnico per forzarlo a cambiare metodo:
+> "Dobbiamo eliminare completamente il reindirizzamento a Stripe Checkout. Voglio l'esperienza nativa iOS come mostrato nel video dell'App Store:
+>  * Native Apple Pay UI: Implementa il PaymentRequest di Stripe in modo che, al clic sul pacchetto, appaia il foglio di pagamento nativo di Apple Pay che sale dal basso. L'utente deve poter pagare con il doppio clic sul tasto laterale dell'iPhone senza mai lasciare l'app.
+>  * Suono Cristallo al Clic: Mantieni il suono del cristallo ogni volta che l'utente seleziona un pacchetto, un istante prima che appaia il pannello di Apple Pay.
+>  * Intro & Audio: Assicurati che l'intro parta in silenzio, faccia il suono del risucchio durante il vortice e finisca con le bolle (pop).
+>  * X di Chiusura e Trial: Nella schermata 'Sblocca Pro', la 'X' deve essere visibile solo se l'utente ha ancora i 2 crediti gratuiti. Se i crediti sono 0, la 'X' deve sparire.
+>  * Pannello Admin: Assicurati che la rotta /admin-panel sia attiva per permettermi di accreditare crediti manualmente tramite lo User ID univoco degli utenti."
+> 
+Cosa succederà ora:
+ * Niente più siti esterni: L'utente rimarrà sempre dentro HAHA.AI.
+ * Conversione immediata: Il "doppio clic" laterale è il modo più veloce per far spendere soldi agli utenti, specialmente quelli che arrivano da TikTok.
+ * Effetto App Store: La tua web-app sembrerà un'app installata ufficialmente, aumentando la fiducia di chi compra.
+Incolla questo comando. Se l'Agente dice che ha bisogno di "Domain Verification" per Apple Pay, digli di procedere pure o di spiegarti dove incollare il file di verifica che Stripe ti fornirà.
+Vuoi che ti aiuti a configurare la password per il tuo pannello admin così puoi già iniziare ad accreditare crediti ai tuoi collaboratori?

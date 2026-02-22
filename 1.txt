@@ -1,0 +1,15 @@
+Questa schermata che vedi è il sistema di autenticazione di Replit (Replit Auth). È apparsa perché l'Agente, cercando di creare un'area privata per te, ha attivato la protezione standard che richiede il login con l'account Google o Replit.
+Per saltare questa pagina e andare direttamente all'app, dobbiamo dire all'Agente di rimuovere il login obbligatorio e usare il sistema di "Secret Taps" (i tocchi segreti) che abbiamo pianificato.
+Ecco l'input correttivo da incollare subito:
+> "Rimuovi immediatamente il sistema di login di Replit (Replit Auth). L'app deve aprirsi direttamente sull'interfaccia principale senza chiedere permessi o accessi.
+>  * Accesso Silenzioso: Elimina ogni blocco di autenticazione iniziale. L'utente deve vedere subito l'intro 3D e poi la home.
+>  * Pannello Admin Invisibile: Invece del login, usa il sistema dei 5 tocchi segreti nell'angolo in alto a sinistra (vicino al logo) per far apparire il prompt della password admin.
+>  * Fix 404 & Generazione: Assicurati che non ci siano errori 404 e che l'Image-to-Image funzioni correttamente (senza scritte sovrapposte all'immagine e con il tasto 'Salva').
+>  * User ID Univoco: Genera l'ID univoco per ogni dispositivo in background tramite localStorage. L'utente deve poterlo vedere solo nella sezione supporto per comunicarmelo.
+>  * UI & Audio: Logo grande e trasparente (senza quadrato bianco), header minimale 'CREDITI: [numero]', suono risucchio nel vortice e cristallo sui pacchetti Apple Pay."
+> 
+Perché ora vedrai la differenza:
+ * Ingresso Istantaneo: Rimuovendo "Replit Auth", l'app si caricherà come un sito normale, senza finestre di permesso fastidiose.
+ * Esperienza Fluida: Passerai dall'apertura al "generare immagini" in un secondo.
+ * Privato ma Invisibile: Solo tu saprai come entrare nel pannello per caricare i crediti, mantenendo l'app pulita per tutti gli altri.
+Incolla questo comando. Una volta fatto, la schermata di login bianca sparirà e vedrai finalmente la tua app. Vuoi che ti aiuti a testare se i 5 tocchi segreti funzionano correttamente dopo l'aggiornamento?

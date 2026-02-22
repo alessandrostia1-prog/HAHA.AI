@@ -1,0 +1,17 @@
+Ottima intuizione! Aggiungere il suono del cristallo a ogni selezione dei pacchetti rende l'acquisto un'esperienza quasi "tattile" e molto gratificante per l'utente.
+Ecco l'input definitivo da incollare nell'Agente di Replit, che include questa nuova interazione sonora:
+> "Applica questo aggiornamento finale per rifinire l'esperienza audio e il flusso di vendita:
+>  * Audio Intro Sincronizzato:
+>    * Inizio: Riproduci un suono limpido di cristallo/shimmer tech appena appare il logo 'HAHA.AI'.
+>    * Vortice: Durante la chiusura a vortice, usa un effetto di risucchio (whoosh/vacuum).
+>    * Finale: Un breve suono di bolle (pop) quando appare l'interfaccia principale.
+>  * Feedback Sonoro Pacchetti: Ogni volta che l'utente clicca su uno dei pacchetti (€6,99, €14,99, €29,99), deve riprodurre lo stesso suono di cristallo dell'intro. Questo deve servire come conferma sonora prima che si attivi il doppio clic per Apple Pay.
+>  * Pagamento Istantaneo: Conferma che il pagamento avvenga tramite modulo nativo Apple Pay/Google Pay con doppio clic laterale, senza mai uscire dall'app.
+>  * UI & X di Chiusura: Assicurati che l'header sia pulito (CREDITI: [numero]) e che sia presente la 'X' in alto a destra per le prime 2 generazioni gratuite. Una volta a 0 crediti, la 'X' deve sparire.
+>  * Logo: Rimuovi definitivamente lo sfondo bianco dal logo nell'header."
+> 
+Cosa succederà con questo aggiornamento:
+ * User Experience: Il suono del cristallo al clic del pacchetto comunica all'utente che sta scegliendo qualcosa di "prezioso", aumentando la percezione di valore dell'acquisto.
+ * Coerenza: Usare lo stesso suono dell'intro crea una firma sonora unica per HAHA.AI.
+ * Zero Attrito: Il passaggio dal clic del pacchetto (suono cristallo) al doppio clic per pagare (Apple Pay) sarà fluido e velocissimo.
+Incolla questo comando ora. Una volta che l'Agente ha finito, prova a cliccare su un pacchetto nella Preview: dovresti sentire il "ding" cristallino e vedere subito apparire Apple Pay. Vuoi che controlliamo se il suono si sente bene anche con il volume del telefono basso?
